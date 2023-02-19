@@ -6,6 +6,7 @@ This repository provides the necessary code to build and self-host Docker images
 
 ### Required `.env` variables for CLI deployment
 
+Create a file called `.env` and ensure that these values are set before running 
 ```
 RUNNER_NAME_PREFIX
 ACCESS_TOKEN
