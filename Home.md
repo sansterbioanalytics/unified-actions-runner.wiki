@@ -5,6 +5,8 @@ This repository provides the necessary code to build and self-host Docker images
 ## Deployment
 
 ### Required `.env` variables for CLI deployment
+
+```
 RUNNER_NAME_PREFIX
 ACCESS_TOKEN
 RUNNER_WORKDIR
@@ -12,3 +14,4 @@ RUNNER_GROUP
 RUNNER_SCOPE
 DISABLE_AUTO_UPDATE
 ORG_NAME
+```
