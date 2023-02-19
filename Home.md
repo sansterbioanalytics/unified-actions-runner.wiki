@@ -1,6 +1,7 @@
 # Unified Actions Runner
+<img align="right" src="https://repository-images.githubusercontent.com/586300411/296a1da6-cd22-4d19-8f3b-cad5a91a14a8" width="600" height="300">
 
-This repository provides the necessary code to build and self-host Docker images that can be used for development and automated testing using self-hosted GitHub Actions Runners. This project is built on the shoulders of [myoung34/docker-github-actions-runner](https://github.com/myoung34/docker-github-actions-runner), which maintains the core Actions Runner configuration.
+> This repository provides the necessary code to build and self-host Docker images that can be used for development and automated testing using self-hosted GitHub Actions Runners. This project is built on the shoulders of [myoung34/docker-github-actions-runner](https://github.com/myoung34/docker-github-actions-runner), which maintains the core Actions Runner configuration.
 
 ## Deployment
 
