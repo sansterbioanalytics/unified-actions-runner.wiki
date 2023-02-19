@@ -6,14 +6,15 @@ This repository provides the necessary code to build and self-host Docker images
 
 ### Required `.env` variables for CLI deployment
 
-Create a file called `.env` and ensure that these values are set before running 
+Create a file called `.env` and ensure that these values are set before running `deploy_local_runner.sh`
 ```
-RUNNER_NAME_PREFIX
-ACCESS_TOKEN
-RUNNER_WORKDIR
+RUNNER_NAME_PREFIX=""
+ACCESS_TOKEN=""
+RUNNER_WORKDIR=""
 RUNNER_GROUP
 RUNNER_SCOPE
 DISABLE_AUTO_UPDATE
+ORG_NAME
 ```
 
 
@@ -66,5 +67,3 @@ A workaround exists, please see [here](https://github.com/myoung34/docker-github
 | `CONFIGURED_ACTIONS_RUNNER_FILES_DIR` | Path to use for runner data. It allows avoiding reregistration each the start of the runner. No default value. |
 | `EPHEMERAL` | Optional flag to configure runner with [`--ephemeral` option](https://docs.github.com/en/actions/hosting-your-own-runners/autoscaling-with-self-hosted-runners#using-ephemeral-runners-for-autoscaling). Ephemeral runners are suitable for autoscaling. |
 | `DISABLE_AUTO_UPDATE` | Optional environment variable to [disable auto updates](https://github.blog/changelog/2022-02-01-github-actions-self-hosted-runners-can-now-disable-automatic-updates/). Auto updates are enabled by default to preserve past behavior. Any value is considered truthy and will disable them. |
-
-ORG_NAME
