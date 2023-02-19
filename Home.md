@@ -14,7 +14,7 @@ RUNNER_WORKDIR
 RUNNER_GROUP
 RUNNER_SCOPE
 DISABLE_AUTO_UPDATE
-
+```
 
 
 ### Security ###
@@ -68,4 +68,3 @@ A workaround exists, please see [here](https://github.com/myoung34/docker-github
 | `DISABLE_AUTO_UPDATE` | Optional environment variable to [disable auto updates](https://github.blog/changelog/2022-02-01-github-actions-self-hosted-runners-can-now-disable-automatic-updates/). Auto updates are enabled by default to preserve past behavior. Any value is considered truthy and will disable them. |
 
 ORG_NAME
-```
