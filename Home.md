@@ -7,17 +7,17 @@
 
 ### Required `.env` variables for CLI deployment
 
-Create a file called `.env` and ensure that these values are set before running `deploy_local_runner.sh`
+Create a file called `.env` and ensure that these values are set before running `deploy_local_org_runner.sh`. Currently this script is only configured for organization-level runners, 
 ```
-RUNNER_NAME_PREFIX=""
-ACCESS_TOKEN=""
-RUNNER_WORKDIR=""
-RUNNER_GROUP
-RUNNER_SCOPE
-DISABLE_AUTO_UPDATE
-ORG_NAME
+RUNNER_NAME_PREFIX="my-host"
+ACCESS_TOKEN="github_pat_aas98dasd9a8sd@@@_YOUR_KEY_HERE_@@@d87sd8s7d8sd78s7ds8d"
+RUNNER_WORKDIR="/tmp/unified-actions-runner"
+RUNNER_GROUP="default"
+RUNNER_SCOPE="org"
+ORG_NAME="your-orgname"
+LABELS="Linux,x86_64,ubuntu-jammy"    ## ADD python-3.10 or r-4.2.2 here for env-specific runners
+DISABLE_AUTO_UPDATE="false"
 ```
-
 
 ### Security ###
 
